@@ -1,0 +1,20 @@
+# Yazılmış konular (tekrar etme)
+- arac-degerleme-sitesi-nedir
+- degerleme-sitesi-alan-adi-secimi
+- emsal-ilan-ile-arac-degerleme
+- galeri-arac-alirken-fiyat-nasil-belirler
+- galeri-stok-devir-hizi
+- galeriler-internetten-nasil-arac-alir
+- instagram-reklami-ile-arac-alimi
+- nokta-fiyat-mi-fiyat-araligi-mi
+- oto-galeri-web-sitesi-nasil-olmali
+- tramer-kaydi-alim-fiyatina-etkisi
+- ulasilamayan-musteriyi-geri-kazanmak
+- galeri-crm-programi-neden-gerekli
+- arac-alim-teklifi-nasil-verilir
+- arac-degerleme-api-nedir
+- kilometre-ve-yas-arac-degerine-etkisi
+- boya-degisen-ekspertiz-alim-fiyati
+- galeri-kar-marji-nasil-hesaplanir
+- plaka-ile-ilan-gecmisi-sorgulama
+- galeri-sitesi-google-ust-sira

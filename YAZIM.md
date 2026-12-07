@@ -5,6 +5,7 @@ Oto galeri sahipleri, araç alım firmaları ve değerleme firmaları (B2B). Ana
 
 ## Dosya
 - Her çalıştırmada TEK yeni yazı: `posts/YYYY-MM-DD-slug.md` (tarih = bugün, İstanbul saati).
+- `posts/` içinde ileri tarihli (henüz yayınlanmamış) yazılar da olabilir; onların konularını da tekrar etme, onlara bağlantı verme.
 - Ön bilgi (birebir bu alanlar):
 ```
 ---
@@ -24,7 +25,7 @@ keywords: 3-6 anahtar kelime, virgülle
 - Uydurma istatistik, yasa maddesi, ücret, rakip platform adı, gerçek galeri/kişi adı, müşteri yorumu YAZMA. Güncel mevzuat ya da ücret anlatacaksan önce web'de doğrula; emin değilsen "güncel bilgiyi resmi kaynaktan kontrol edin" de.
 - "Fiyat garantisi", "kesin satış fiyatı" deme; değerlemeler gösterge fiyattır.
 - 2-4 iç bağlantı ver. Sadece şu yollar ya da `posts/` içinde tarihi bugün veya daha eski olan yazılar:
-  `/kurumsal-degerleme-sitesi`, `/galeri-web-sitesi`, `/arac-degerleme-yazilimi`, `/galeri-degerleme-paneli`, `/oto-galeri-crm`, `/arac-degerleme-api`, `/#paketler`, `/#sizi-arayalim`, `/blog/SLUG`.
+  `/kurumsal-degerleme-sitesi`, `/galeri-web-sitesi`, `/arac-degerleme-yazilimi`, `/galeri-degerleme-paneli`, `/oto-galeri-crm`, `/arac-degerleme-api`, `/oto-galeri-yazilimi`, `/arac-alim-sitesi-kurulumu`, `/hazir-arac-degerleme-scripti`, `/#paketler`, `/#sizi-arayalim`, `/blog/SLUG`.
 - Paket bilgisi gerekirse: Silver 19.999 TL/ay (5.000 değerleme, yönetici + 1 personel), Silver Plus 39.999 TL/ay (20.000, 5 panel hesabı, WhatsApp teklif onayı, sahibinden emsal, fiyat kırılımı, fırsat araçları), Gold 49.999 TL/ay (50.000, sınırsız kullanıcı, plaka ile ilan/fiyat geçmişi, gecelik plaka eşleşme, müşteriye gösterilen fiyatı güncelleme, satış kayıtları ve stok, SMS doğrulama, blog), Platinum 59.999 TL/ay (sınırsız, değerleme sonrası yapay zeka telefon araması).
 - Son paragraf, konuyla bağlantılı kısa bir yönlendirme olsun (ör. kurumsal değerleme sitesi ya da panel sayfasına bağlantı). Sayfa altına zaten "Sizi arayalım" kutusu eklenir; ayrı büyük CTA bölümü yazma.
 

@@ -29,3 +29,4 @@
 - sezonluk-ikinci-el-piyasa-galeri
 - arac-degerleme-firmasi-kurmak
 - degerleme-sitesinde-donusum-orani
+- google-ads-arac-alim-reklami

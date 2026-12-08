@@ -28,3 +28,4 @@
 - piyasa-alti-firsat-araclari
 - sezonluk-ikinci-el-piyasa-galeri
 - arac-degerleme-firmasi-kurmak
+- degerleme-sitesinde-donusum-orani

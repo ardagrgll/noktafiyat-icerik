@@ -30,3 +30,4 @@
 - arac-degerleme-firmasi-kurmak
 - degerleme-sitesinde-donusum-orani
 - google-ads-arac-alim-reklami
+- arac-degerleme-programi-nasil-secilir

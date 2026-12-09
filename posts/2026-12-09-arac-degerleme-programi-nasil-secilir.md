@@ -65,4 +65,4 @@ Bir programı denerken kendi stoğunuzdan ya da son aylarda aldığınız araçl
 
 ## Sonuç
 
-Doğru araç değerleme programı; güncel veriye dayanan, tek rakam veren, hasar ve kilometreyi hesaba katan, ekibinizle ve müşteri takibinizle aynı yerde çalışan programdır. noktafiyat'ın [galeri değerleme programı](/galeri-degerleme-programi) tek rakamlı değerlemeyi, kendi alan adınızda çalışan değerleme sitesi ve CRM paneliyle birlikte sunar; emsal, fiyat kırılımı ve fiyat güncelleme gibi özellikler [paketlere](/#paketler) göre değişir.
+Doğru araç değerleme programı; güncel veriye dayanan, tek rakam veren, hasar ve kilometreyi hesaba katan, ekibinizle ve müşteri takibinizle aynı yerde çalışan programdır. noktafiyat'ın [galeri değerleme programı](/galeri-degerleme-programi) tek rakamlı değerlemeyi, kendi alan adınızda çalışan değerleme sitesi ve CRM paneliyle birlikte sunar; emsal, fiyat kırılımı ve fiyat güncelleme gibi özellikler paketlere göre değişir.

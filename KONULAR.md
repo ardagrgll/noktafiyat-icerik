@@ -31,3 +31,4 @@
 - degerleme-sitesinde-donusum-orani
 - google-ads-arac-alim-reklami
 - arac-degerleme-programi-nasil-secilir
+- galeri-takip-programi-alim-satim-takibi

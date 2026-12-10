@@ -33,3 +33,4 @@
 - arac-degerleme-programi-nasil-secilir
 - galeri-takip-programi-alim-satim-takibi
 - oto-galeri-nasil-yonetilir
+- takas-arac-degeri-nasil-belirlenir

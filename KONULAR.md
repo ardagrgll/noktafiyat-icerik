@@ -35,3 +35,4 @@
 - oto-galeri-nasil-yonetilir
 - takas-arac-degeri-nasil-belirlenir
 - arac-piyasa-degeri-nasil-belirlenir
+- hafif-ticari-arac-alim-riski

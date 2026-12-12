@@ -36,3 +36,4 @@
 - takas-arac-degeri-nasil-belirlenir
 - arac-piyasa-degeri-nasil-belirlenir
 - hafif-ticari-arac-alim-riski
+- lpgli-arac-alim-riski

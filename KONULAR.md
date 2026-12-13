@@ -38,3 +38,4 @@
 - hafif-ticari-arac-alim-riski
 - lpgli-arac-alim-riski
 - oto-galeri-programi-nasil-secilir
+- agir-hasar-kayitli-arac-alim-riski

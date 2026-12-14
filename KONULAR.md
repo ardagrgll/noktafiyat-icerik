@@ -40,3 +40,4 @@
 - oto-galeri-programi-nasil-secilir
 - agir-hasar-kayitli-arac-alim-riski
 - otomatik-sanzimanli-arac-alim-riski
+- dizel-arac-alim-riski

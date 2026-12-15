@@ -42,3 +42,4 @@
 - otomatik-sanzimanli-arac-alim-riski
 - dizel-arac-alim-riski
 - premium-arac-alim-riski
+- kiralik-arac-cikisli-arac-alim-riski

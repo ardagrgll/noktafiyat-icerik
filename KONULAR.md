@@ -45,3 +45,4 @@
 - kiralik-arac-cikisli-arac-alim-riski
 - hacizli-rehinli-arac-alim-riski
 - taksi-cikisli-arac-alim-riski
+- arac-hazirlik-maliyeti-galeri

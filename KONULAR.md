@@ -44,3 +44,4 @@
 - premium-arac-alim-riski
 - kiralik-arac-cikisli-arac-alim-riski
 - hacizli-rehinli-arac-alim-riski
+- taksi-cikisli-arac-alim-riski

@@ -49,3 +49,4 @@
 - modifiyeli-arac-alim-riski
 - hazir-arac-degerleme-scripti-mi-kurumsal-site-mi
 - arac-degerleme-raporu-nasil-hazirlanir
+- galeri-ilan-fotografi-nasil-cekilir

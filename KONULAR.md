@@ -51,3 +51,4 @@
 - arac-degerleme-raporu-nasil-hazirlanir
 - galeri-ilan-fotografi-nasil-cekilir
 - degerleme-sitesi-sahte-basvuru
+- sel-hasarli-arac-alim-riski

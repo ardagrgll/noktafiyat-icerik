@@ -53,3 +53,4 @@
 - degerleme-sitesi-sahte-basvuru
 - sel-hasarli-arac-alim-riski
 - galeri-satis-sonrasi-musteri-takibi
+- kilometre-dusurulmus-arac-nasil-anlasilir

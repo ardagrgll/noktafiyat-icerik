@@ -1,6 +1,6 @@
 ---
 title: Bakım geçmişi araç değerini nasıl etkiler? Galeri gözüyle alım rehberi
-description: Bakım geçmişi araç değerine nasıl yansır? Servis kaydı olan ve olmayan araçta galeri alım fiyatını nasıl belirlemeli, hangi belgeleri istemeli, nelere dikkat etmeli?
+description: Bakım geçmişi araç değerine nasıl yansır? Servis kaydı olan ve olmayan araçta galeri alım fiyatını nasıl belirlemeli, hangi belgeleri istemeli?
 date: 2026-12-21
 slug: bakim-gecmisi-arac-alim-fiyati
 category: Değerleme

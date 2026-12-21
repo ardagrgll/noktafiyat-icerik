@@ -54,3 +54,4 @@
 - sel-hasarli-arac-alim-riski
 - galeri-satis-sonrasi-musteri-takibi
 - kilometre-dusurulmus-arac-nasil-anlasilir
+- bakim-gecmisi-arac-alim-fiyati

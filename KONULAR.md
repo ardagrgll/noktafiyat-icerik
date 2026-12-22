@@ -57,3 +57,4 @@
 - bakim-gecmisi-arac-alim-fiyati
 - otv-muafiyetli-engelli-arac-alim-riski
 - kasa-degisimi-makyaj-arac-degerine-etkisi
+- airbag-acmis-arac-alim-riski

@@ -58,3 +58,4 @@
 - otv-muafiyetli-engelli-arac-alim-riski
 - kasa-degisimi-makyaj-arac-degerine-etkisi
 - airbag-acmis-arac-alim-riski
+- konsinye-arac-satisi-galeri

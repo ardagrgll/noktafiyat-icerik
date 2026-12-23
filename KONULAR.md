@@ -59,3 +59,4 @@
 - kasa-degisimi-makyaj-arac-degerine-etkisi
 - airbag-acmis-arac-alim-riski
 - konsinye-arac-satisi-galeri
+- arac-alim-satici-itirazlari

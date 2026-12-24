@@ -60,3 +60,4 @@
 - airbag-acmis-arac-alim-riski
 - konsinye-arac-satisi-galeri
 - arac-alim-satici-itirazlari
+- galeri-ilan-aciklamasi-nasil-yazilir

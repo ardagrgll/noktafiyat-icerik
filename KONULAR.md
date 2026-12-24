@@ -61,3 +61,4 @@
 - konsinye-arac-satisi-galeri
 - arac-alim-satici-itirazlari
 - galeri-ilan-aciklamasi-nasil-yazilir
+- sifir-arac-fiyati-ikinci-el-degerine-etkisi

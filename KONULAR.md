@@ -64,3 +64,4 @@
 - sifir-arac-fiyati-ikinci-el-degerine-etkisi
 - galeri-personel-prim-sistemi
 - arac-alim-talebi-onceliklendirme
+- model-yili-degisimi-arac-degerine-etkisi

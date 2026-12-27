@@ -66,3 +66,4 @@
 - arac-alim-talebi-onceliklendirme
 - model-yili-degisimi-arac-degerine-etkisi
 - yasli-arac-alim-riski
+- galeri-yillik-hedef-planlama

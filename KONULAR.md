@@ -67,3 +67,4 @@
 - model-yili-degisimi-arac-degerine-etkisi
 - yasli-arac-alim-riski
 - galeri-yillik-hedef-planlama
+- galeri-arac-tanitim-videosu

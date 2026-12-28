@@ -69,3 +69,4 @@
 - galeri-yillik-hedef-planlama
 - galeri-arac-tanitim-videosu
 - motor-degisen-arac-alim-riski
+- fotograf-ile-arac-on-degerleme

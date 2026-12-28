@@ -68,3 +68,4 @@
 - yasli-arac-alim-riski
 - galeri-yillik-hedef-planlama
 - galeri-arac-tanitim-videosu
+- motor-degisen-arac-alim-riski

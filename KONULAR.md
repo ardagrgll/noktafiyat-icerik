@@ -70,3 +70,4 @@
 - galeri-arac-tanitim-videosu
 - motor-degisen-arac-alim-riski
 - fotograf-ile-arac-on-degerleme
+- galeri-ilan-fiyati-nasil-belirlenir

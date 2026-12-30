@@ -72,3 +72,4 @@
 - fotograf-ile-arac-on-degerleme
 - galeri-ilan-fiyati-nasil-belirlenir
 - arac-alim-reklami-basvuru-basina-maliyet
+- arizali-arac-alim-fiyati

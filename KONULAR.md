@@ -74,3 +74,4 @@
 - arac-alim-reklami-basvuru-basina-maliyet
 - arizali-arac-alim-fiyati
 - arac-degerleme-dogrulugu-nasil-olculur
+- arac-rengi-ikinci-el-fiyatina-etkisi

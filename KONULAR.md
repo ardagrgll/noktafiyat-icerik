@@ -77,3 +77,4 @@
 - arac-rengi-ikinci-el-fiyatina-etkisi
 - degerleme-formu-kvkk-musteri-verisi
 - sehir-disindan-arac-alimi-galeri
+- galeride-alim-fiyati-standardi

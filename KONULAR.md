@@ -76,3 +76,4 @@
 - arac-degerleme-dogrulugu-nasil-olculur
 - arac-rengi-ikinci-el-fiyatina-etkisi
 - degerleme-formu-kvkk-musteri-verisi
+- sehir-disindan-arac-alimi-galeri

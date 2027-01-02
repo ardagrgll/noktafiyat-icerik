@@ -78,3 +78,4 @@
 - degerleme-formu-kvkk-musteri-verisi
 - sehir-disindan-arac-alimi-galeri
 - galeride-alim-fiyati-standardi
+- donanim-paketi-arac-degerine-etkisi

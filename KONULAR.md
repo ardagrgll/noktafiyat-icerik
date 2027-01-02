@@ -79,3 +79,4 @@
 - sehir-disindan-arac-alimi-galeri
 - galeride-alim-fiyati-standardi
 - donanim-paketi-arac-degerine-etkisi
+- cin-markasi-arac-alim-riski
